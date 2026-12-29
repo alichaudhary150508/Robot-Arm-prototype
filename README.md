@@ -19,7 +19,7 @@ A lightweight prototype of a 2-servo robot arm built mostly from layered cardboa
 * **Clicking the joystick:** Both servos move to `90°`, and the **red and green LEDs flash** until the move finishes.
 
 ## How to Run
-1. Open the sketch inside the `arduino/` folder using the Arduino IDE.
+1. Copy the code from **Robot_Arm_Prototype_Code.ino**
 2. Select **Arduino Uno** and your serial port.
 3. Click **Upload**.
 
