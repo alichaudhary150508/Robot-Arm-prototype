@@ -9,7 +9,7 @@ A lightweight prototype of a 2-servo robot arm built mostly from layered cardboa
 * 1x Joystick module (controls the arm)
 * 1x Red LED
 * 1x Green LED
-* 2x 220 kΩ resistors (for the LEDs)
+* 2x 220 Ω resistors (for the LEDs)
 * 1x Breadboard
 * Cardboard and jumper wires
 
